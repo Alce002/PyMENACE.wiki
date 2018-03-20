@@ -1,4 +1,3 @@
-# Board
 Class responsible for tracking game.
 
 ### Methods
