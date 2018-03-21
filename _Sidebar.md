@@ -1,2 +1,2 @@
 - [Home](Home)
-- [Board](board/Board)
+- [Board](board)
