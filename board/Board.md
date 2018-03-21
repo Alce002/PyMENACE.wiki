@@ -2,10 +2,16 @@ Class responsible for tracking game.
 
 ### Methods
 <a id="update">
-_update(pos, player)_
+<i>update(pos, player)</i>
 </a>
 
-Updates board if the supplied move is valid
+Updates the current game state if the supplied move is valid.
+
+A valid move consists of an (x, y) coordinate pointing to an open position on the board. Together with the coordinate, a character corresponding to the moving player is required. This character must match the expected player for the move to be considered valid.
+
+Along with updating the board, end conditions are identified. As long as the game continues the return value is 0, a draw returns 1 and a win returns a character corresponding to the winning player.
+
+After the game has ended all moves are considered invalid.
 
 Arguments
 - pos: a tuple of an (x, y) coordinate pair
@@ -21,12 +27,17 @@ Return value
     - -1 if the move is invalid
 
 <a id="output_board">
-_output_board()_
+<i>output_board()</i>
 </a>
 
-A generator which yields the current board state
+Outputs the current game state.
+
+Yields a tuple consisting of an (x, y) coordinate and which player has made a move at that position. 0 represents an empty position.
 
 Return value
 - A tuple of
-   - a tuple of an (x, y) coordinate pair
-   - the board state at that coordinate
+    - a tuple of an (x, y) coordinate pair
+    - the board state at that coordinate
+        - 0 if empty
+        - 'X' if player 1
+        - 'O' if player 2

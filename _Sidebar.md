@@ -1,4 +1,4 @@
-- [Home](Home)
+- [Home](home)
 - [Board](board)
     - [update](board#update)
     - [output_board](board#output_board)
