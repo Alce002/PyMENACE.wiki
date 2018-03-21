@@ -1,7 +1,9 @@
 Class responsible for tracking game.
 
 ### Methods
+<a id="update">
 _update(pos, player)_
+</a>
 
 Updates board if the supplied move is valid
 
@@ -18,7 +20,9 @@ Return value
     - the player who won
     - -1 if the move is invalid
 
+<a id="output_board">
 _output_board()_
+</a>
 
 A generator which yields the current board state
 
